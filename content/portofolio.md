@@ -41,7 +41,7 @@ socials:
   github: "github.com/cahyaning0204"
 
 contact:
-  location: "Bogor, West Java, Indonesia"
+  location: "Bekasi, West Java, Indonesia"
   email: "cahyaningsessa@gmail.com"
 
 # ==========================================
